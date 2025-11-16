@@ -1,0 +1,19 @@
+<resources>
+    <style name="Theme.MzansiLingo" parent="Theme.Material3.Dark.NoActionBar">
+        <!-- System bars -->
+        <item name="android:statusBarColor">@color/mz_navy_dark</item>
+        <item name="android:navigationBarColor">@color/mz_navy_dark</item>
+
+        <!-- Material 3 color tokens -->
+        <item name="colorPrimary">@color/mz_accent_green</item>
+        <item name="colorOnPrimary">@color/mz_navy_dark</item>
+        <item name="colorSecondary">@color/mz_accent_yellow</item>
+        <item name="colorOnSecondary">@color/mz_navy_dark</item>
+
+        <!-- Surface colors -->
+        <item name="colorSurface">@color/mz_navy_dark</item>
+        <item name="colorOnSurface">@color/mz_white</item>
+        <item name="colorSurfaceVariant">@color/mz_field_fill</item>
+        <item name="colorOnSurfaceVariant">@color/mz_navy_dark</item>
+    </style>
+</resources>

@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Mzansi Lingo</string>
+    <string name="default_message">Jy het 'n nuwe kennisgewing.</string>
+
+    <string name="Notification_NewRequest_Title">Nuwe Versoek</string>
+    <string name="Notification_NewRequest_Message">'n Nuwe diensversoek is ingedien.</string>
+
+    <string name="action_view">Sien</string>
+    <string name="action_dismiss">Maak toe</string>
+</resources>

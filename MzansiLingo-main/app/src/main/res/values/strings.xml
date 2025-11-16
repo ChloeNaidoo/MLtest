@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">MzansiLingo</string>
+    <string name="unknown">Unknown</string>
+    <string name="default_web_client_id">370111223511-smns9as07tusftm5u1dsumn2dbrl3qub.apps.googleusercontent.com</string>
+
+    <string name="app_name">Mzansi Lingo</string>
+    <string name="default_message">You have a new notification.</string>
+
+    <!-- Notifications -->
+    <string name="Notification_NewRequest_Title">New Request</string>
+    <string name="Notification_NewRequest_Message">A new service request was submitted.</string>
+
+    <!-- UI -->
+    <string name="action_view">View</string>
+    <string name="action_dismiss">Dismiss</string>
+</resources>
+

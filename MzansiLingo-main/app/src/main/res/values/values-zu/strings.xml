@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Mzansi Lingo</string>
+    <string name="default_message">Unesaziso esisha.</string>
+
+    <string name="Notification_NewRequest_Title">Isicelo Esisha</string>
+    <string name="Notification_NewRequest_Message">Isicelo somsebenzi esisha sithunyelwe.</string>
+
+    <string name="action_view">Buka</string>
+    <string name="action_dismiss">Susa</string>
+</resources>
